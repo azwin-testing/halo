@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Card Dummy Template</title>
+    <style>
+      /* Base Reset */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f7f6;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      /* Card Container */
+      .card {
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        width: 100%;
+        max-width: 350px;
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      /* Hover effect for interactivity */
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      /* Card Image */
+      .card-image {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      /* Card Content Area */
+      .card-content {
+        padding: 20px;
+      }
+
+      /* Card Title */
+      .card-title {
+        font-size: 1.5rem;
+        color: #333333;
+        margin-bottom: 10px;
+      }
+
+      /* Card Text */
+      .card-text {
+        font-size: 0.95rem;
+        color: #666666;
+        line-height: 1.5;
+        margin-bottom: 20px;
+      }
+
+      /* Card Button */
+      .card-btn {
+        display: inline-block;
+        width: 100%;
+        padding: 12px;
+        background-color: #007bff;
+        color: #ffffff;
+        text-align: center;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 600;
+        transition: background-color 0.2s ease;
+      }
+
+      .card-btn:hover {
+        background-color: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img src="https://placeholder.com" alt="Dummy Image" class="card-image" />
+      <div class="card-content">
+        <h2 class="card-title">Azwin</h2>
+        <p class="card-text">
+          Halo namaku azwin, aku adalah seorang mahasiswa yang sedang belajar
+          pemrograman web. Aku sangat tertarik dengan dunia teknologi dan ingin
+          terus mengembangkan keterampilanku di bidang ini.
+        </p>
+        <a href="#" class="card-btn">Learn More</a>
+      </div>
+    </div>
+  </body>
+</html>
